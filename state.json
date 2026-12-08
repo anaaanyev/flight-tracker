@@ -3,10 +3,10 @@
     {
       "origin": "MOW",
       "dest": "BKK",
-      "min_price": 25724,
+      "min_price": 23303,
       "min_info": {
-        "price": 25724,
-        "date": "2027-01-09",
+        "price": 23303,
+        "date": "2027-01-20",
         "airline": "CZ",
         "transfers": 1
       },
