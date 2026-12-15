@@ -21,10 +21,10 @@
     {
       "origin": "MOW",
       "dest": "DAD",
-      "min_price": 43306,
+      "min_price": 46508,
       "min_info": {
-        "price": 43306,
-        "date": "2026-12-20",
+        "price": 46508,
+        "date": "2027-01-05",
         "airline": "SU",
         "transfers": 1
       },
